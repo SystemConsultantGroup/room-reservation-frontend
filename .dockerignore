@@ -1,0 +1,17 @@
+.git
+node_modules
+.next
+out
+build
+coverage
+.vercel
+draft
+next-env.d.ts
+*.tsbuildinfo
+
+**/.env*
+**/.npmrc
+**/.netrc
+**/.ssh
+**/*.pem
+**/*.key
